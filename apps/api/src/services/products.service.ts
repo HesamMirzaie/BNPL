@@ -18,6 +18,24 @@ const products: Product[] = [
     price: 999,
     imageUrl: '',
   },
+  {
+    id: 3,
+    name: 'iPad',
+    price: 500,
+    imageUrl: '',
+  },
+  {
+    id: 4,
+    name: 'TV',
+    price: 800,
+    imageUrl: '',
+  },
+  {
+    id: 5,
+    name: 'Guitar',
+    price: 1200,
+    imageUrl: '',
+  },
 ];
 
 export const getProducts = (): Product[] => {

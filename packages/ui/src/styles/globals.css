@@ -1,0 +1,108 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "@fontsource-variable/manrope";
+
+@custom-variant dark (&:is(.dark *));
+@source "../../../apps/**/*.{ts,tsx}";
+@source "../../../components/**/*.{ts,tsx}";
+@source "../**/*.{ts,tsx}";
+
+@theme inline {
+  --font-manrope: "Manrope Variable", sans-serif;
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  --color-primary: #3a9acf;
+  --color-primary-dark: #2d81a4;
+  --color-primary-light: #60b4d7;
+  --color-secondary: #2bb8a0;
+  --color-secondary-dark: #229380;
+  --color-secondary-light: #55c6b3;
+  --color-success: #27ae60;
+  --color-warning: #e2b93b;
+  --color-error: #eb5757;
+  --color-black-1: #1e1e1e;
+  --color-black-2: #1b1e27;
+  --color-white-1: #ffffff;
+  --color-white-2: #f3f5fa;
+  --color-gray-1: #2a2f3a;
+  --color-gray-2: #666c7b;
+  --color-gray-3: #9ca3b5;
+  --color-gray-4: #c9ceda;
+  --color-gray-5: #e5e8ef;
+}
+
+:root {
+  --primary: #3a9acf;
+  --primary-dark: #2d81a4;
+  --primary-light: #60b4d7;
+  --secondary: #2bb8a0;
+  --secondary-dark: #229380;
+  --secondary-light: #55c6b3;
+  --success: #27ae60;
+  --warning: #e2b93b;
+  --error: #eb5757;
+  --black-1: #1e1e1e;
+  --black-2: #1b1e27;
+  --white-1: #ffffff;
+  --white-2: #f3f5fa;
+  --gray-1: #2a2f3a;
+  --gray-2: #666c7b;
+  --gray-3: #9ca3b5;
+  --gray-4: #c9ceda;
+  --gray-5: #e5e8ef;
+}
+
+.dark {
+  --primary: #3a9acf;
+  --primary-dark: #2d81a4;
+  --primary-light: #60b4d7;
+  --secondary: #2bb8a0;
+  --secondary-dark: #229380;
+  --secondary-light: #55c6b3;
+  --success: #27ae60;
+  --warning: #e2b93b;
+  --error: #eb5757;
+  --black-1: #1e1e1e;
+  --black-2: #1b1e27;
+  --white-1: #ffffff;
+  --white-2: #f3f5fa;
+  --gray-1: #2a2f3a;
+  --gray-2: #666c7b;
+  --gray-3: #9ca3b5;
+  --gray-4: #c9ceda;
+  --gray-5: #e5e8ef;
+}
+
+.bg-gradient-primary-secondary {
+  background: linear-gradient(
+    to top right,
+    var(--color-primary),
+    var(--color-secondary)
+  );
+}
+
+.text-gradient-primary-secondary {
+  background: linear-gradient(
+    to top right,
+    var(--color-primary),
+    var(--color-secondary)
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+@layer base {
+  html {
+    font-family: "Manrope Variable", sans-serif;
+  }
+
+  body {
+    @apply font-manrope;
+  }
+}
+
+button {
+  cursor: pointer;
+}

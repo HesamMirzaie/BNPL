@@ -1,3 +1,5 @@
+import { Button } from '@workspace/ui/components';
+
 // apps/web/app/products/page.tsx
 async function getProducts() {
   const res = await fetch('http://localhost:4000/products', {
@@ -14,8 +16,8 @@ export default async function ProductsPage() {
     <div className="grid grid-cols-3 gap-4">
       {products.map((p: { id: string; name: string; price: number }) => (
         <div key={p.id} className="border rounded p-4">
-          <h2>{p.name}</h2>
           <p>${p.price}</p>
+          <Button>Buy Now</Button>
         </div>
       ))}
     </div>
